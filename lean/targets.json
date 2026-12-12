@@ -31,8 +31,8 @@
         "locator": "Aufgaben, volume 27 (1844), printed p. 87, numbered item 6. The title page of the article names G. Eisenstein on p. 86. Its closing dateline on p. 88 is Berlin, December 1843.",
         "path": "README.md",
         "prior_credit": "Eisenstein posed the infinitude problem. Euler established that the Fermat number at index five is composite. Boklan and Conway gave a probabilistic heuristic for finiteness. Prunescu gave a finite-range Fermat prime counting formula.",
-        "revision": "5daa0b5da729d0d5814f7d96c881901fd267d243",
-        "sha256": "e783dd5e1c1b164238382092a2fd1ce619b50a10e6b3246b1f820309743962fb"
+        "revision": "be95f078ae1cfb9efade7447d069a02aaf6dba09",
+        "sha256": "49b54cc9efc9b5fc0d8fdb1937d972efc7ca5be0b34a1b2414e523aa1dae1e76"
       },
       "state": "preparing",
       "target_digest": "f921a6ea5fa4804dacbf39397591b504ccbbf9349997c9df2e6363cfb6dda033"
