@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Index zero is included and yields the Fermat number three.",
+      "clause": "index-domain",
+      "conclusion": "The domain includes zero and extends beyond every finite bound.",
+      "definitions": "Lean's natural numbers are the nonnegative integers and include zero.",
+      "dependencies": "The binder uses the standard Lean natural-number type imported through Mathlib.",
+      "hypotheses": "Every natural-number index is eligible for the prime filter.",
+      "nonvacuity": "Index zero provides an actual member of the prime-index subtype.",
+      "quantifiers": "The subtype ranges over every natural-number index.",
+      "scope_and_credit": "The frozen statements in both languages make the standard zero-based convention explicit, in agreement with the fixed upstream declaration.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Indices zero and one give three and five, respectively.",
+      "clause": "fermat-number",
+      "conclusion": "The arithmetic expression gives exactly the Fermat value used by item 6.",
+      "definitions": "It raises two to the exponent formed by raising two to the index, then adds one to the result.",
+      "dependencies": "Pinned Mathlib defines Nat.fermatNumber by the same expression and records its strict monotonicity.",
+      "hypotheses": "Both powers are defined in the natural numbers for every allowed index.",
+      "nonvacuity": "Both exponentiations strictly increase with the index, so distinct indices yield distinct values.",
+      "quantifiers": "The expression assigns one value to every natural-number index.",
+      "scope_and_credit": "The two powers and the final addition agree with the printed item and with the formula in both frozen translations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The known prime terms are at indices zero through four and have values 3, 5, 17, 257, and 65537. Euler's factorization of the index-five term uses the factors 641 and 6700417.",
+      "clause": "primality",
+      "conclusion": "An index is in the subtype exactly when its Fermat value is prime.",
+      "definitions": "Nat.Prime holds for a natural number at least two whose only natural divisors are one and itself.",
+      "dependencies": "Mathlib's Nat.prime_def gives the usual natural-number divisibility characterization of Nat.Prime.",
+      "hypotheses": "Every Fermat value is at least three, so every value is either prime or composite.",
+      "nonvacuity": "Index zero passes the filter and index five fails it.",
+      "quantifiers": "The filter checks each value at its own index.",
+      "scope_and_credit": "Euler's factorization refutes Fermat's all-prime conjecture and leaves Eisenstein's infinitude question open. Boklan and Conway recount the factorization in the prologue of their expanded paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Keller's December 5, 2025 table marks indices five through thirty-two composite and thirty-three as the first unresolved index. It records further composite indices and lists the five initial primes as the only known primes.",
+      "clause": "infinitude",
+      "conclusion": "The target asserts infinitely many prime Fermat values. Its negation asserts finiteness and allows any finite number of further prime terms.",
+      "definitions": "Infinite applies to the subtype of indices satisfying the prime predicate.",
+      "dependencies": "The fixed Formal Conjectures declaration uses Infinite on the same prime-index subtype after expanding Nat.fermatNumber. The two composite declarations have different conclusions.",
+      "hypotheses": "The index set is unbounded before filtering, and the value map is injective.",
+      "nonvacuity": "Both infinitude claims can hold together at the level of a partition of the natural numbers. The finite computations establish instances of each predicate and leave the infinite tail open.",
+      "quantifiers": "For every natural-number bound there must be a larger index whose Fermat value is prime.",
+      "scope_and_credit": "Boklan and Conway's section IV estimate belongs to their probabilistic model. Prunescu's theorem 8.1 counts prime values of the form six times a bounded natural number plus five. The initial value three falls outside that formula. Both works leave the global finiteness question open.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2c8e6751e527f02d795209c6e1d387acc2f95ea59a29491fa4d9f68b3a433f55",
+  "repository": "lean4human/L4H-20261212-203809-2E90-InfinitelyManyFermatPrimes",
+  "reviewer_operation": "site-review-eBCYWjsIgZ5zZIj50OjzbdxxVFAyQ-lpM-tgg_9ZBUc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Item 6 on printed page 87 of Eisenstein's Aufgaben asks to prove the existence of infinitely many primes of the form 2 raised to the power 2 raised to n, plus 1. Page 86 names G. Eisenstein, and page 88 dates the manuscript Berlin, December 1843. The journal volume appeared in 1844. The item contains one request. The modern question preserves its positive proposition and makes the standard zero-based indexing explicit. The frozen Lean formula is the expansion of Nat.fermatNumber at the pinned Mathlib revision. Its strict increase makes counting distinct prime values equivalent to counting their indices. The fixed Formal Conjectures file and the cited November 2026 snapshot list the two composite questions separately. The composite index set is the complement of the prime index set because every term is at least three. Both sets could be infinite. Finiteness of the prime set would force the composite set to be infinite. Finiteness of the composite set would force the prime set to be infinite. The four clauses cover the index domain, value formula, prime predicate, and infinitude assertion. KaTeX 0.19.1 rendered both frozen statements and both assumptions with matching MathML for all twelve inline formula occurrences.",
+  "source_digest": "49b54cc9efc9b5fc0d8fdb1937d972efc7ca5be0b34a1b2414e523aa1dae1e76",
+  "target_id": "proposition"
+}
