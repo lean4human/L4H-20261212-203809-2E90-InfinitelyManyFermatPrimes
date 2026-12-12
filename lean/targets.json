@@ -24,6 +24,30 @@
           "value": "形式化明确了费马数列和素性谓词，使同一个命题可以接受无穷性的证明，也可以通过有限性的证明来否证。"
         }
       },
+      "review": {
+        "boundary_cases": "Index zero yields three and index five yields the composite number 4294967297. Keller's December 2025 summary gives composite terms at every index from five through thirty-two, with thirty-three the first index of unknown character in that summary.",
+        "correspondence": {
+          "conclusion": "The proposition asserts that the subtype of indices with prime Fermat values is infinite.",
+          "correspondence": "The Fermat number map is strictly increasing, so it gives a bijection between those indices and the Fermat prime values in the source.",
+          "definitions": "The frozen text and Lean compute the inner power of two, use it as the exponent of the outer power of two, and then add one.",
+          "hypotheses": "The only restriction on an index is membership in the natural numbers, starting at zero.",
+          "reviewer": "site-review-eBCYWjsIgZ5zZIj50OjzbdxxVFAyQ-lpM-tgg_9ZBUc",
+          "scope": "The target covers Eisenstein's prime infinitude question. The fixed Formal Conjectures file lists compositeness above index four and infinitude of composite terms as separate questions.",
+          "source_statement": "Eisenstein's Aufgaben, printed page 87, item 6, asks for a proof that infinitely many prime numbers have the displayed Fermat form."
+        },
+        "dependencies": "The frozen proposition imports Mathlib and builds the closed statement from natural-number arithmetic, Nat.Prime, and Infinite. The fixed Formal Conjectures declaration provides a statement for comparison.",
+        "domains": "The index, exponentiation bases, and resulting values are natural numbers. Nat.Prime gives the usual divisibility test for natural-number primality.",
+        "evidence": {
+          "audit_sha256": "adc2eb82cc3de3840290ff22865bb65afa567f4465adac48f16c0a2884dd68b8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2c8e6751e527f02d795209c6e1d387acc2f95ea59a29491fa4d9f68b3a433f55"
+        },
+        "nonvacuity": "The filtered subtype contains index zero and excludes index five. Any finite list of prime indices leaves the infinitude question open.",
+        "preparer": "site-publication-be95f078ae1cfb9efade7447d069a02aaf6dba09",
+        "reviewer": "site-review-eBCYWjsIgZ5zZIj50OjzbdxxVFAyQ-lpM-tgg_9ZBUc",
+        "source_sha256": "49b54cc9efc9b5fc0d8fdb1937d972efc7ca5be0b34a1b2414e523aa1dae1e76",
+        "target_digest": "f921a6ea5fa4804dacbf39397591b504ccbbf9349997c9df2e6363cfb6dda033"
+      },
       "source": {
         "authors": [
           "Gotthold Eisenstein"
@@ -34,7 +58,7 @@
         "revision": "be95f078ae1cfb9efade7447d069a02aaf6dba09",
         "sha256": "49b54cc9efc9b5fc0d8fdb1937d972efc7ca5be0b34a1b2414e523aa1dae1e76"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f921a6ea5fa4804dacbf39397591b504ccbbf9349997c9df2e6363cfb6dda033"
     }
   }

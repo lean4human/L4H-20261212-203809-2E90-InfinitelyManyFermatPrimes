@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "The index $n$ ranges over $\\mathbb{N} = \\{0, 1, 2, \\ldots\\}$.",
+      "id": "index-domain",
+      "lean_fragment": "n : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For each nonnegative integer $n$, let $F_n = 2^{2^n} + 1$.",
+      "id": "fermat-number",
+      "lean_fragment": "((2 : ℕ) ^ ((2 : ℕ) ^ n) + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$F_n$ is prime",
+      "id": "primality",
+      "lean_fragment": "Nat.Prime ((2 : ℕ) ^ ((2 : ℕ) ^ n) + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Are there infinitely many indices $n$ for which $F_n$ is prime?",
+      "id": "infinitude",
+      "lean_fragment": "Infinite {n : ℕ | Nat.Prime ((2 : ℕ) ^ ((2 : ℕ) ^ n) + 1)}",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-be95f078ae1cfb9efade7447d069a02aaf6dba09",
+  "reading": {
+    "en": {
+      "contribution": "The Lean target states that infinitely many indices of the zero-based Fermat sequence give prime values. A proof of finiteness would settle the question in the negative.",
+      "credit": "Gotthold Eisenstein posed the infinitude problem. Euler proved that the term at index five is composite. Boklan and Conway gave a probabilistic heuristic favoring finiteness, and Mihai Prunescu gave a formula for counting Fermat primes in a bounded range.",
+      "motivation": "The first five Fermat numbers are prime, yet the next twenty-eight are composite. Eisenstein asked whether prime terms keep appearing arbitrarily far along this rapidly growing sequence.",
+      "statement": "For each nonnegative integer $n$, let $F_n = 2^{2^n} + 1$. Are there infinitely many indices $n$ for which $F_n$ is prime?",
+      "title": "Infinitude of Fermat primes"
+    },
+    "zh": {
+      "contribution": "Lean 命题断言，从零开始编号的费马数列有无穷多个素数项。若能证明素数项只有有限多个，就能给出原问的否定答案。",
+      "credit": "戈特霍尔德·艾森斯坦提出了费马素数的无穷性问题。欧拉证明了下标为五的费马数是合数。博克兰和康威给出了支持有限性的概率启发式，米哈伊·普鲁内斯库给出了在有界范围内计数费马素数的公式。",
+      "motivation": "费马数列的前五项都是素数，紧随其后的二十八项都是合数。艾森斯坦问的是，在这个增长极快的数列中，是否总能在任意给定的下标之后找到素数项。",
+      "statement": "对每个非负整数 $n$，令 $F_n = 2^{2^n} + 1$。是否有无穷多个下标 $n$ 使 $F_n$ 为素数？",
+      "title": "费马素数的无穷性"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-203809-2E90-InfinitelyManyFermatPrimes",
+  "review_scope": {
+    "boundary_cases": "Index zero yields three and index five yields the composite number 4294967297. Keller's December 2025 summary gives composite terms at every index from five through thirty-two, with thirty-three the first index of unknown character in that summary.",
+    "correspondence": {
+      "conclusion": "The proposition asserts that the subtype of indices with prime Fermat values is infinite.",
+      "correspondence": "The Fermat number map is strictly increasing, so it gives a bijection between those indices and the Fermat prime values in the source.",
+      "definitions": "The frozen text and Lean compute the inner power of two, use it as the exponent of the outer power of two, and then add one.",
+      "hypotheses": "The only restriction on an index is membership in the natural numbers, starting at zero.",
+      "reviewer": "site-review-eBCYWjsIgZ5zZIj50OjzbdxxVFAyQ-lpM-tgg_9ZBUc",
+      "scope": "The target covers Eisenstein's prime infinitude question. The fixed Formal Conjectures file lists compositeness above index four and infinitude of composite terms as separate questions.",
+      "source_statement": "Eisenstein's Aufgaben, printed page 87, item 6, asks for a proof that infinitely many prime numbers have the displayed Fermat form."
+    },
+    "dependencies": "The frozen proposition imports Mathlib and builds the closed statement from natural-number arithmetic, Nat.Prime, and Infinite. The fixed Formal Conjectures declaration provides a statement for comparison.",
+    "domains": "The index, exponentiation bases, and resulting values are natural numbers. Nat.Prime gives the usual divisibility test for natural-number primality.",
+    "nonvacuity": "The filtered subtype contains index zero and excludes index five. Any finite list of prime indices leaves the infinitude question open.",
+    "preparer": "site-publication-be95f078ae1cfb9efade7447d069a02aaf6dba09",
+    "reviewer": "site-review-eBCYWjsIgZ5zZIj50OjzbdxxVFAyQ-lpM-tgg_9ZBUc",
+    "source_sha256": "49b54cc9efc9b5fc0d8fdb1937d972efc7ca5be0b34a1b2414e523aa1dae1e76",
+    "target_digest": "f921a6ea5fa4804dacbf39397591b504ccbbf9349997c9df2e6363cfb6dda033"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Gotthold Eisenstein"
+    ],
+    "locator": "Aufgaben, volume 27 (1844), printed p. 87, numbered item 6. The title page of the article names G. Eisenstein on p. 86. Its closing dateline on p. 88 is Berlin, December 1843.",
+    "path": "README.md",
+    "prior_credit": "Eisenstein posed the infinitude problem. Euler established that the Fermat number at index five is composite. Boklan and Conway gave a probabilistic heuristic for finiteness. Prunescu gave a finite-range Fermat prime counting formula.",
+    "revision": "be95f078ae1cfb9efade7447d069a02aaf6dba09",
+    "sha256": "49b54cc9efc9b5fc0d8fdb1937d972efc7ca5be0b34a1b2414e523aa1dae1e76"
+  },
+  "source_digest": "49b54cc9efc9b5fc0d8fdb1937d972efc7ca5be0b34a1b2414e523aa1dae1e76",
+  "sources": {
+    "README.md": {
+      "sha256": "49b54cc9efc9b5fc0d8fdb1937d972efc7ca5be0b34a1b2414e523aa1dae1e76"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\nInfinite {n : ℕ | Nat.Prime ((2 : ℕ) ^ ((2 : ℕ) ^ n) + 1)}\n)\n",
+    "state": "preparing",
+    "target_digest": "f921a6ea5fa4804dacbf39397591b504ccbbf9349997c9df2e6363cfb6dda033"
+  },
+  "target_id": "proposition"
+}
