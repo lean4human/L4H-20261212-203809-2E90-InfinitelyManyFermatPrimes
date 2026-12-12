@@ -1,3 +1,19 @@
+# Infinitude of Fermat primes
+
+## Original statement
+
+For each nonnegative integer $n$, let $F_n = 2^{2^n} + 1$. Are there infinitely many indices $n$ for which $F_n$ is prime?
+
+## Source or original work
+
+Gotthold Eisenstein, Aufgaben, Journal für die reine und angewandte Mathematik, volume 27 (1844), item 6 on p. 87.
+
+## Definitions and assumptions
+
+The index $n$ ranges over $\mathbb{N} = \{0, 1, 2, \ldots\}$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
